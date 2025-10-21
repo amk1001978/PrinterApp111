@@ -1,6 +1,8 @@
 public class PrinterApp {
     public static void main(String[] args) {
+         // Step 1: Declare the creator's name
         String creator = "md Sabir Hossin"; 
+        // Step 2: Declare numeric variables for calculations
 
         double number1 = 5.0; 
         double number2 = 2.0; 
@@ -31,6 +33,9 @@ public class PrinterApp {
         division = number1 / number2;
         
         System.out.println((int)number1 + " / " + (int)number2 + " = " + division);
+
+         // Step 7: Perform and display subtraction
+         
 
         
         subtraction = number1 - number2;
